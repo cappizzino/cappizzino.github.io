@@ -1,0 +1,13 @@
+        {
+          "id": "remora",
+          "acronym": "REMORA",
+          "title": "REMORA: Swarm Robotics for the Improvement and Observation of Aquatic Resources",
+          "funding": "Compete 2030 Programme (ANI) COMPETE2030-FEDER-01429400",
+          "organisation": "Ingeniarius LDA",
+          "date": "Jul 2025 – Ongoing",
+          "location": "Porto, Portugal",
+          "bullets": [
+            "REMORA is a project focused on improving aquatic resource management in Portugal and the EU through swarm robotics and digital twins, targeting TRL 6 for the blue economy.",
+            "As a robotic engineer, I develop software for swarm robotic systems, focusing on coordination, communication, and collective behaviour in distributed robotics."
+          ]
+        },

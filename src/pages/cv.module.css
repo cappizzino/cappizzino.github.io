@@ -276,7 +276,7 @@
   .content {
     column-count: 2;
     column-gap: 8mm;
-    column-fill: auto;
+    column-fill: balance;
   }
 
   .section {
