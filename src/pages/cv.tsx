@@ -1,4 +1,5 @@
 import Layout from '@theme/Layout';
+import useBaseUrl from '@docusaurus/useBaseUrl';
 import { useEffect } from 'react';
 import cvData from '../data/cv.json';
 import styles from './cv.module.css';
@@ -68,6 +69,8 @@ function CvSection({section}: {section: Section}) {
 }
 
 export default function CvPage() {
+  const photoUrl = useBaseUrl(cvData.photo);
+
   useEffect(() => {
     const root = document.documentElement;
     const updatePrintDate = () => {
@@ -115,6 +118,15 @@ export default function CvPage() {
 
         <article className={styles.resume} aria-label="Curriculum Vitae">
           <header className={styles.header}>
+            {cvData.showPhoto && (
+              <img
+                className={styles.photo}
+                src={photoUrl}
+                alt={cvData.name}
+                width={128}
+                height={128}
+              />
+            )}
             <h1>{cvData.name}</h1>
             <p className={styles.headline}>{cvData.headline}</p>
             <p className={styles.personal}>

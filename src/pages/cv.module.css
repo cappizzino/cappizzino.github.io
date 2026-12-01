@@ -37,8 +37,19 @@
 }
 
 .header {
+  display: flow-root;
   padding-bottom: 1.75rem;
   border-bottom: 3px solid var(--ifm-color-primary);
+}
+
+.photo {
+  float: right;
+  width: 128px;
+  height: 128px;
+  margin: 0 0 0.75rem 1.5rem;
+  border-radius: 8px;
+  object-fit: cover;
+  object-position: center 60%;
 }
 
 .header h1 {
@@ -174,6 +185,12 @@
 }
 
 @media (max-width: 600px) {
+  .photo {
+    width: 80px;
+    height: 80px;
+    margin-left: 1rem;
+  }
+
   .main {
     padding: 1.5rem 1rem 3rem;
   }
@@ -253,6 +270,13 @@
     margin-bottom: 4mm;
     border-color: black;
     break-inside: avoid;
+  }
+
+  .photo {
+    width: 28mm;
+    height: 28mm;
+    margin: 0 0 2mm 5mm;
+    border-radius: 2mm;
   }
 
   .header h1 {
